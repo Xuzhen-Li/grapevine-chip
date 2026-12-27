@@ -1,5 +1,22 @@
 # Why the panel is built this way
 
+## Figures
+
+Published figures and photographs that illustrate this page, from the [figure gallery](../figures/verified_20261224/README.md) ([中文](../figures/verified_20261224/README.zh.md)). Sources and licences are given under each figure.
+
+![A bunch of red grapes (Cabernet Sauvignon) in a row of vines in the vineyards of Lalande-de-Pomerol, Bordeaux, France.](../figures/verified_20261224/P_cabernet_sauvignon_bunch.jpg)
+
+*A bunch of red grapes (Cabernet Sauvignon) in a row of vines in the vineyards of Lalande-de-Pomerol, Bordeaux, France.* Photo: Christophe Eyquem. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grappe_de_raisin_cabernet_sauvignon.jpg). Licence: CC BY 3.0; reproduced unchanged.
+
+![A bunch of white table grapes.](../figures/verified_20261224/P_white_table_grapes.jpg)
+
+*A bunch of white table grapes.* Photo: Carl Davies, CSIRO. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3368_White_Grapes.jpg). Licence: CC BY 3.0; reproduced unchanged.
+
+![Riesling grapes at Schloss Johannisberg, Germany.](../figures/verified_20261224/P_riesling_schloss_johannisberg_cc0.jpg)
+
+*Riesling grapes at Schloss Johannisberg, Germany.* Photo: Gerda Arendt. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Riesling_grapes_at_Schloss_Johannisberg.jpg). Licence: CC0; reproduced unchanged.
+
+
 This page explains the design rationale behind the grapevine capture panel.
 Every point comes from the step files in [steps/](steps/) and the notes in
 [../notes/](../notes/). Where the notes provide a reason, it is cited as

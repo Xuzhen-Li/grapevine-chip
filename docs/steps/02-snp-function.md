@@ -1,5 +1,14 @@
 # 2. Annotate SNP function
 
+## Figures
+
+Published figures and photographs that illustrate this page, from the [figure gallery](../../figures/verified_20261224/README.md) ([中文](../../figures/verified_20261224/README.zh.md)). Sources and licences are given under each figure.
+
+![Design and construction of the grapevine 200K Axiom SNP array: key steps from accessions and DNA extraction through SNP selection and quality assessment, with the phylogenetic relationships of the accessions used to choose SNP sequences.](../../figures/verified_20261224/grape200k2025_fig1_array_design_and_phenotyping.jpg)
+
+*Design and construction of the grapevine 200K Axiom SNP array: key steps from accessions and DNA extraction through SNP selection and quality assessment, with the phylogenetic relationships of the accessions used to choose SNP sequences.* Zhang Y, Wang Y, Henke M, Carbonell-Bejerano P, Wang Z, Bert P, Wang Y, Li H, Kong J, Fan P, Dai Z, Liang Z (2025). Integrating dense genotyping with high-throughput phenotyping empowers the genetic dissection of berry quality and resilience traits in grapevine. *Advanced Science*, Fig. 1. [doi:10.1002/advs.202412587](https://doi.org/10.1002/advs.202412587) ([PMC12362751](https://pmc.ncbi.nlm.nih.gov/articles/PMC12362751/)); image file: [PMC open-access dataset](https://pmc-oa-opendata.s3.amazonaws.com/PMC12362751.1/ADVS-12-2412587-g004.jpg). Licence: CC BY 4.0; reproduced unchanged.
+
+
 ## Input
 
 - Recorded in the local notebook at lines 167–222, under this step.
