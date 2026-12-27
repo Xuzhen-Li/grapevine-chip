@@ -1,5 +1,14 @@
 # 3. Filter MAF and missingness
 
+## Figures
+
+Published figures and photographs that illustrate this page, from the [figure gallery](../../figures/verified_20261224/README.md) ([中文](../../figures/verified_20261224/README.zh.md)). Sources and licences are given under each figure.
+
+![Distribution of polymorphism information content (PIC) values of the SNP markers on a target-capture panel. A rice example, used to show a polymorphism summary of panel markers.](../../figures/verified_20261224/ricecapture2022_fig2_panel_pic_distribution.jpg)
+
+*Distribution of polymorphism information content (PIC) values of the SNP markers on a target-capture panel. A rice example, used to show a polymorphism summary of panel markers.* Lee C, Cheon KS, Shin Y, Oh H, Jeong YM, Jang H, Park YC, Kim KY, Cho HC, Won YJ, Baek J, Cha YS, Kim SL, Kim KH, Ji H (2022). Development and application of a target capture sequencing SNP-genotyping platform in rice. *Genes*, Fig. 2. [doi:10.3390/genes13050794](https://doi.org/10.3390/genes13050794) ([PMC9141132](https://pmc.ncbi.nlm.nih.gov/articles/PMC9141132/)); image file: [PMC open-access dataset](https://pmc-oa-opendata.s3.amazonaws.com/PMC9141132.1/genes-13-00794-g002.jpg). Licence: CC BY 4.0; reproduced unchanged.
+
+
 ## Input
 
 - Recorded in the local notebook at lines 251–296, under this step.

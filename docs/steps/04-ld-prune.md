@@ -1,5 +1,14 @@
 # 4. LD prune
 
+## Figures
+
+Published figures and photographs that illustrate this page, from the [figure gallery](../../figures/verified_20261224/README.md) ([中文](../../figures/verified_20261224/README.zh.md)). Sources and licences are given under each figure.
+
+![Linkage within a family and the decay of linkage disequilibrium in populations over generations.](../../figures/verified_20261224/S16_commons_linkage_and_LD_decay.png)
+
+*Linkage within a family and the decay of linkage disequilibrium in populations over generations.* William S. Bush, Jason H. Moore (from PLOS Computational Biology 2012, [doi:10.1371/journal.pcbi.1002822](https://doi.org/10.1371/journal.pcbi.1002822)). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Linkage_and_Linkage_Disequilibrium.png). Licence: CC BY 3.0; reproduced unchanged.
+
+
 ## Input
 
 - Recorded in the local notebook at lines 300–310 for the MAF 0.01 and missingness 0.5 VCF. Those lines are plain shell, not wrapped as SBATCH.

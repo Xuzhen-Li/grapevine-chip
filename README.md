@@ -16,6 +16,22 @@ The grapevine 167K walkthrough is in
 [grapeancestry](https://github.com/Xuzhen-Li/grapeancestry) (demo report:
 [ramos2019_np.batch.report.html](https://xuzhen-li.github.io/grapeancestry/demo/results/ramos2019_np.batch.report.html)).
 
+## Figures
+
+All figures for this repository, grouped by step, are on the [figure gallery](figures/verified_20261224/README.md) ([中文](figures/verified_20261224/README.zh.md)). The step pages also show the figures that belong to them.
+
+![Dormant grapevines trained along wires in a vineyard in the Cape Winelands, with cover crops growing between the rows.](figures/verified_20261224/P_vineyard_cape_winelands_cc0.jpg)
+
+*Dormant grapevines trained along wires in a vineyard in the Cape Winelands, with cover crops growing between the rows.* Photo: lumoplank. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cape_Winelands_-_Stellenbosch3785.jpg). Licence: CC0; reproduced unchanged.
+
+![An old vine of the rare wild grape (Vitis vinifera subsp. sylvestris) in the Ketscher Rheininsel nature reserve, Germany.](figures/verified_20261224/P_vitis_sylvestris_wild_grape_cc0.jpg)
+
+*An old vine of the rare wild grape (Vitis vinifera subsp. sylvestris) in the Ketscher Rheininsel nature reserve, Germany.* Photo: AnRo0002. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20140606Vitis_vinifera_subsp._sylvestris05.jpg). Licence: CC0; reproduced unchanged.
+
+![Two workflows for variant discovery from grapevine resequencing data, with the depth-of-coverage distributions per site and the genotype concordance between callers.](figures/verified_20261224/G15_M002_grape_variant_calling_workflows_PMC7467000_fig1.jpg)
+
+*Two workflows for variant discovery from grapevine resequencing data, with the depth-of-coverage distributions per site and the genotype concordance between callers.* Kim MS, Hur YY, Kim JH, Jeong SC (2020). Genome resequencing, improvement of variant calling, and population genomic analyses provide insights into the seedlessness in the genus Vitis. *G3: Genes, Genomes, Genetics*, Fig. 1. [doi:10.1534/g3.120.401521](https://doi.org/10.1534/g3.120.401521) ([PMC7467000](https://pmc.ncbi.nlm.nih.gov/articles/PMC7467000/)); image file: [PMC open-access dataset](https://pmc-oa-opendata.s3.amazonaws.com/PMC7467000.1/3365f1.jpg). Licence: CC BY 4.0; reproduced unchanged.
+
 ## Design in short
 
 1. Start from whole-genome SNP calls on the VS1 reference (19 chromosomes).
