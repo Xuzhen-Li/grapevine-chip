@@ -1,12 +1,12 @@
 # Design steps
 
-Each file is Input, Do, and Get.
+Each step file is divided into Input, Do, and Get sections.
 
-Source: the local notebook in `00_array`. Commands were copied out of a working notebook. A block that starts with `#!/bin/bash` and `#SBATCH` is a pasted cluster job, not a command this repository runs or supports. Cluster paths under `<DATA_DIR>/...` are left as names of what the notes point at; they are not reproduced here as a recipe.
+These notes come from a local working notebook in `00_array`. Any block beginning with `#!/bin/bash` and `#SBATCH` is a copied cluster job, not a command this repository runs or supports. Cluster paths under `<DATA_DIR>/...` are kept only to show what the notes referenced, rather than as a runnable recipe.
 
-Sequencing results stay off GitHub. This file does not include VCFs, BAMs, or probe tables.
+Sequencing outputs are kept off GitHub, so VCFs, BAMs, and probe tables are not included here.
 
-Each step is its own file.
+Each step is documented in its own file:
 
 - [1. Look at where reads and sites fall on the annotation](steps/01-annotation-overlap.md)
 - [2. Annotate SNP function](steps/02-snp-function.md)

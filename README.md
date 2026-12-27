@@ -1,24 +1,14 @@
 # grapevine-chip
 
-Notes on how a grapevine SNP capture panel was designed: which sites were
-kept, how they were spaced, and why. Start with
-[docs/DESIGN_RATIONALE.md](docs/DESIGN_RATIONALE.md).
+This repository documents the design of a grapevine SNP capture panel: which sites were retained, how they were spaced, and why. Start with [docs/DESIGN_RATIONALE.md](docs/DESIGN_RATIONALE.md).
 
-This is a record of a single design, written from a working notebook. It is
-not a pipeline you can run from start to finish. Many commands are pasted from
-cluster (SLURM) jobs referencing paths that existed only on that cluster. VCFs, BAMs, and
-probe tables are not included in the repository.
+It is a record of a single design compiled from a working notebook, not a runnable pipeline. Many commands come directly from SLURM jobs referencing paths that existed only on that cluster. VCFs, BAMs, and probe tables are not included.
 
-To analyze data from an existing chip, use
-[gtbs-chip-service-kit](https://github.com/Xuzhen-Li/gtbs-chip-service-kit)
-(genotyping by target sequencing).
-The grapevine 167K walkthrough is in
-[grapeancestry](https://github.com/Xuzhen-Li/grapeancestry) (demo report:
-[ramos2019_np.batch.report.html](https://xuzhen-li.github.io/grapeancestry/demo/results/ramos2019_np.batch.report.html)).
+To analyze genotyping by target sequencing data from an existing chip, use [gtbs-chip-service-kit](https://github.com/Xuzhen-Li/gtbs-chip-service-kit). The walkthrough for the grapevine 167K panel is in [grapeancestry](https://github.com/Xuzhen-Li/grapeancestry), with a demo report at [ramos2019_np.batch.report.html](https://xuzhen-li.github.io/grapeancestry/demo/results/ramos2019_np.batch.report.html).
 
 ## Figures
 
-All figures for this repository, grouped by step, are on the [figure gallery](figures/verified_20261224/README.md) ([中文](figures/verified_20261224/README.zh.md)). The step pages also show the figures that belong to them.
+All figures for this repository are collected by step in the [figure gallery](figures/verified_20261224/README.md) ([中文](figures/verified_20261224/README.zh.md)), and each step page also includes its own figures.
 
 ![Dormant grapevines trained along wires in a vineyard in the Cape Winelands, with cover crops growing between the rows.](figures/verified_20261224/P_vineyard_cape_winelands_cc0.jpg)
 
@@ -34,29 +24,25 @@ All figures for this repository, grouped by step, are on the [figure gallery](fi
 
 ## Design in short
 
-1. Start from whole-genome SNP calls on the VS1 reference (19 chromosomes).
-2. Keep biallelic SNPs; filter by MAF and missingness (0.01/0.5 loose; a 0.05/0.4 strict set appears in file names, though its command was not recorded).
-3. LD-prune with `plink --indep-pairwise 50 5 <r2>`, run at r² 0.1, 0.3, and 0.5 (file names also show 0.4 and 0.7). This cutoff determines the panel size.
-4. Keep sites with a mean depth of at least 10.
+1. Start with whole-genome SNP calls on the VS1 reference (19 chromosomes).
+2. Retain biallelic SNPs and filter by MAF and missingness (0.01/0.5 for the loose threshold; file names also reference a stricter 0.05/0.4 set whose command was not recorded).
+3. Prune for LD with `plink --indep-pairwise 50 5 <r2>` at r² cutoffs of 0.1, 0.3, and 0.5 (file names also show 0.4 and 0.7). This cutoff determines the panel size.
+4. Filter to sites with a mean depth of at least 10.
 5. Score each site by minor allele frequency.
-6. Keep one site per 2 kb window, selecting the one with the highest MAF.
-7. Repeat that selection inside exons, genes, and CDS, then merge.
-8. Add planned classes (breeding sites, population-private sites). These were never scripted.
-9. Freeze the union. Vendor scoring was planned as the final step and was not recorded.
+6. Select one site per 2 kb window, keeping the site with the highest MAF.
+7. Repeat this selection within exons, genes, and CDS, then merge the resulting sets.
+8. Add planned site classes (breeding sites and population-private sites); this step was never scripted.
+9. Freeze the union. Vendor scoring was planned as the final step, though it was not recorded.
 
-After the chip is made, compare its genotypes against whole-genome
-calls on the same samples (`scripts/stat_italy/hete2homo.py`; a synthetic
-example is in `scripts/stat_italy/example_synthetic/`). The script pairs the
-two files row by row, so both must list the same sites in the same order and
-the same samples in the same columns; it stops with a message if they do not.
+Once the chip is produced, compare its genotypes against whole-genome calls on the same samples with `scripts/stat_italy/hete2homo.py` (see `scripts/stat_italy/example_synthetic/` for a synthetic example). Because the script pairs the two files row by row, both inputs must list the same sites in the same order and the same samples in the same columns; otherwise, it stops with a message.
 
 ## Source
 
-The steps follow a local notebook in a folder named `00_array`. Reference names in that notebook are `VS1.final.fa` and `VS1.final.gff3`. The chromosome count passed to plink is `--chr-set 19`.
+These steps follow a local notebook in a folder named `00_array`. In that notebook, the reference files are named `VS1.final.fa` and `VS1.final.gff3`, and the chromosome count is passed to plink as `--chr-set 19`.
 
 ## Step files
 
-One file per step, each divided into Input, Do, and Get. Index: [docs/steps.md](docs/steps.md).
+Each step is documented in one file divided into Input, Do, and Get sections; see [docs/steps.md](docs/steps.md) for the index.
 
 1. [Where reads and sites fall](docs/steps/01-annotation-overlap.md)
 2. [SNP function](docs/steps/02-snp-function.md)
